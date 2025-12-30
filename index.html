@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Tertipli Evim</title>
+
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 820px;
+            margin: 40px auto;
+            padding: 24px;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .lang-switch {
+            text-align: right;
+            margin-bottom: 16px;
+        }
+
+        .lang-switch button {
+            background: none;
+            border: 1px solid #ddd;
+            padding: 6px 12px;
+            margin-left: 6px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .lang-switch button.active {
+            background-color: #333;
+            color: #fff;
+            border-color: #333;
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-bottom: 6px;
+        }
+
+        h2 {
+            font-size: 20px;
+            margin-top: 32px;
+            margin-bottom: 12px;
+        }
+
+        p, li {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .date {
+            font-size: 14px;
+            color: #777;
+            margin-bottom: 24px;
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 14px;
+            color: #777;
+            text-align: center;
+        }
+
+        .lang {
+            display: none;
+        }
+
+        .lang.active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="lang-switch">
+        <button id="btn-tr" class="active" onclick="setLang('tr')">TR</button>
+        <button id="btn-en" onclick="setLang('en')">EN</button>
+    </div>
+
+    <!-- TURKISH -->
+    <div id="tr" class="lang active">
+        <h1>Gizlilik Politikası</h1>
+        <div class="date">Son güncelleme: 1 Ocak 2026</div>
+
+        <p>
+            <strong>Tertipli Evim</strong>, kullanıcı gizliliğine önem verir.
+            Uygulama herhangi bir kişisel veriyi toplamaz, saklamaz veya paylaşmaz.
+        </p>
+
+        <h2>Toplanan Bilgiler</h2>
+        <p>Tertipli Evim hiçbir kişisel bilgiyi toplamaz. Uygulama aşağıdaki verilere erişmez:</p>
+        <ul>
+            <li>Ad, soyad</li>
+            <li>E-posta adresi</li>
+            <li>Telefon numarası</li>
+            <li>Konum bilgisi</li>
+            <li>Fotoğraf veya medya</li>
+            <li>Kişiler / rehber</li>
+            <li>Cihaz tanımlayıcıları</li>
+        </ul>
+
+        <h2>Yerel Veri Saklama</h2>
+        <p>Uygulama içinde oluşturulan:</p>
+        <ul>
+            <li>Temizlik görevleri</li>
+            <li>Oda bazlı temizlik planları</li>
+            <li>Günlük görevler</li>
+            <li>Temizlik takvimi</li>
+            <li>Hatırlatıcı ayarları</li>
+        </ul>
+        <p>
+            yalnızca kullanıcının cihazında saklanır.
+            Veriler herhangi bir sunucuya gönderilmez ve üçüncü taraflarla paylaşılmaz.
+        </p>
+
+        <h2>Bildirimler</h2>
+        <p>
+            Tertipli Evim, kullanıcının izniyle temizlik hatırlatmaları ve planlanan görevler için
+            bildirim gönderebilir. Bildirim izni cihaz ayarlarından kapatılabilir.
+        </p>
+
+        <h2>Üçüncü Taraf Hizmetler</h2>
+        <ul>
+            <li>Reklam hizmeti kullanmaz</li>
+            <li>Analitik veya takip sistemi içermez</li>
+            <li>Üçüncü taraf SDK kullanmaz</li>
+        </ul>
+
+        <h2>İletişim</h2>
+        <p>
+            Uygulama: <strong>Tertipli Evim</strong><br>
+            E-posta: <a href="mailto:info.tertiplievim@gmail.com">info.tertiplievim@gmail.com</a>
+        </p>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="en" class="lang">
+        <h1>Privacy Policy</h1>
+        <div class="date">Last updated: January 1, 2026</div>
+
+        <p>
+            <strong>Tertipli Evim</strong> respects your privacy.
+            This application does not collect, store, or share any personal data.
+        </p>
+
+        <h2>Information Collection and Use</h2>
+        <p>Tertipli Evim does not collect any personal information.</p>
+
+        <h2>Local Data Storage</h2>
+        <p>
+            All data created within the app is stored only on the user’s device
+            and is never transmitted to any server or shared with third parties.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+            Application: <strong>Tertipli Evim</strong><br>
+            Email: <a href="mailto:info.tertiplievim@gmail.com">info.tertiplievim@gmail.com</a>
+        </p>
+    </div>
+
+    <footer>
+        © 2026 Tertipli Evim
+    </footer>
+
+</div>
+
+<script>
+    function setLang(lang) {
+        document.getElementById("tr").classList.remove("active");
+        document.getElementById("en").classList.remove("active");
+        document.getElementById("btn-tr").classList.remove("active");
+        document.getElementById("btn-en").classList.remove("active");
+
+        document.getElementById(lang).classList.add("active");
+        document.getElementById("btn-" + lang).classList.add("active");
+    }
+</script>
+
+</body>
+</html>
